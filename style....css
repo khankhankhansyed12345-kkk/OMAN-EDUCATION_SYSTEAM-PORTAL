@@ -1,0 +1,408 @@
+/* Global Reset & Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f4f8 100%);
+  color: #1e293b;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 14px 24px;
+ 
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(15, 76, 129, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.nav-brand {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #0f4c81;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.nav-links a.active {
+  background-color: #0f4c81;
+  color: white;
+  box-shadow: 0 4px 12px rgba(15, 76, 129, 0.25);
+}
+
+/* Hero Header */
+.hero-header {
+  /* background: linear-gradient(135deg, #0f4c81 0%, #1d4ed8 100%); */
+  background-image: url(/Colleges\ IN\ OMAN.jpg);
+  color: white;
+  padding: 36px 28px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(15, 76, 129, 0.2);
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+  background-size: cover;
+  height: 170px;
+}
+
+.hero-header:hover {
+  transform: translateY(-3px);
+}
+
+.hero-header h1 {
+  font-size: 1.9rem;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.hero-header p {
+  font-size: 1.05rem;
+  opacity: 0.92;
+}
+
+/* Main Content Card */
+.main-card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.section-heading {
+  color: #0f4c81;
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+}
+
+/* Responsive Table Styling */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(15, 76, 129, 0.07);
+}
+
+table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption {
+  caption-side: top;
+  font-weight: 700;
+  color: #0f4c81;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background-color 0.25s ease;
+}
+
+th {
+  background: linear-gradient(135deg, #0f4c81 0%, #1d4ed8 100%);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.sector-cell {
+  background-color: #f8fafc;
+  font-weight: 700;
+  color: #0f4c81;
+  border-right: 1px solid #e2e8f0;
+}
+
+tbody tr:hover td:not(.sector-cell) {
+  background-color: #eff6ff;
+}
+
+.badge-free {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #166534;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.scholarship-row td {
+  background-color: #fef9c3;
+  color: #854d0e;
+  border-bottom: none;
+}
+
+.scholarship-row:hover td {
+  background-color: #fef08a !important;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #cbd5e1, transparent);
+  margin: 32px 0;
+}
+
+/* Form & Fieldset Styling */
+fieldset {
+  border-radius: 16px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  padding: 26px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+fieldset:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 8px 24px rgba(15, 76, 129, 0.06);
+}
+
+legend {
+  background-color: #0f4c81;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-grid .form-group {
+  margin-bottom: 0;
+}
+
+label {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.hint {
+  font-weight: 500;
+  color: #1d4ed8;
+  font-size: 0.85rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background-color: white;
+  color: #1e293b;
+  transition: all 0.25s ease;
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="date"]:hover,
+input[type="number"]:hover,
+select:hover,
+textarea:hover {
+  border-color: #60a5fa;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
+}
+
+/* Radio & Checkbox Styling */
+.radio-group {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding-top: 6px;
+}
+
+.radio-label,
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background-color: white;
+  border: 1px solid #cbd5e1;
+  transition: all 0.25s ease;
+}
+
+.radio-label:hover,
+.checkbox-label:hover {
+  border-color: #1d4ed8;
+  background-color: #eff6ff;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #1d4ed8;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #1d4ed8;
+  color: white;
+  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #0f4c81;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(15, 76, 129, 0.4);
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.btn-secondary:hover {
+  background-color: #cbd5e1;
+  transform: translateY(-3px);
+}
+
+/* Dynamic Result Box */
+.result-box {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: linear-gradient(to right, #eff6ff, #dbeafe);
+  border-left: 5px solid #1d4ed8;
+  color: #0f4c81;
+  font-weight: 600;
+  line-height: 1.7;
+  display: none;
+  box-shadow: 0 6px 18px rgba(29, 78, 216, 0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #0f4c81;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-radius: 16px;
+  margin-top: 25px;
+  font-size: 0.95rem;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .hero-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .main-card {
+    padding: 22px 16px;
+  }
+
+  fieldset {
+    padding: 18px 14px;
+  }
+}

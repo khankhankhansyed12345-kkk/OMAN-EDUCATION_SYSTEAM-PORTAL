@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education in Oman | Colleges in Oman Page</title>
+  <!-- Separate CSS file -->
+  <link rel="stylesheet" href="style....css">
+</head>
+<body>
+
+  <div class="container">
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+  <div class="nav-brand">OMAN EDUCATION</div>
+  <div class="nav-links">
+    <a href="INDEX.HTML">Home Page</a>
+<a href="index.....html">Introduction Page</a>
+  <a href="index....html" class="active">Colleges in Oman </a>
+  <a href="index...html">Schools in Oman </a>
+<a href="index..html">About Us</a>
+</div>
+</nav>
+
+<!-- Header Section -->
+<header class="hero-header">
+
+</header>
+
+<!-- Main Content -->
+<main class="main-card">
+<section class="table-section">
+  <h2 class="section-heading">Higher Education Institutions in Oman</h2>
+
+  <!-- Responsive Table Wrapper -->
+<div class="table-responsive">
+  <table>
+      <caption>Higher Education Institutions &amp; Approximate Course Fees (OMR)</caption>
+        <thead>
+  <tr>
+  <th>Sector</th>
+  <th>Institution Name</th>
+  <th>Location</th>
+  <th>Fee / Course (OMR)</th>
+  </tr>
+  </thead>
+<tbody>
+<tr>
+  <td rowspan="2" class="sector-cell">Public Universities</td>
+  <td>Sultan Qaboos University (SQU)</td>
+  <td>Muscat</td>
+  <td><span class="badge-free">0 (Public Funded)</span></td>
+</tr>
+<tr>
+    <td>University of Technology and Applied Sciences (UTAS)</td>
+    <td>Muscat &amp; Branches</td>
+    <td><span class="badge-free">0 (Public Funded)</span></td>
+  </tr>
+  <tr>
+    <td rowspan="2" class="sector-cell">Private Universities</td>
+    <td>University of Nizwa</td>
+    <td>Nizwa</td>
+    <td><strong>250 OMR</strong></td>
+  </tr>
+  <tr>
+        <td>Sohar University</td>
+  <td>Sohar</td>
+  <td><strong>220 OMR</strong></td>
+</tr>
+<tr class="scholarship-row">
+  <td colspan="4">🎓 <strong>Eligible Omani citizens may receive government scholarships covering tuition at approved institutions.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+      <hr class="divider">
+
+      <!-- Semester Fee Calculator Form -->
+      <section class="form-section">
+        <h2 class="section-heading">Semester Fee Calculator Form</h2>
+<form id="collegeForm" name="collegeForm">
+<fieldset>
+  <legend>Student &amp; Course Details</legend>
+
+  <div class="form-grid">
+    <div class="form-group">
+      <label for="studentName">Full Name</label>
+    <input type="text" id="studentName" name="studentName" placeholder="Enter your full name">
+  </div>
+
+<div class="form-group">
+  <label for="studentEmail">Email Address</label>
+  <input type="email" id="studentEmail" name="studentEmail" placeholder="student@example.om">
+</div>
+
+  <div class="form-group">
+    <label for="intakeDate">Preferred Semester Start Date</label>
+    <input type="date" id="intakeDate" name="intakeDate">
+  </div>
+
+<div class="form-group">
+<label for="collegeSelect">Select Private Institution</label>
+<select id="collegeSelect" name="collegeSelect">
+  <option value="250">University of Nizwa (250 OMR / course)</option>
+  <option value="220">Sohar University (220 OMR / course)</option>
+  <option value="280">GUtech (280 OMR / course)</option>
+  </select>
+</div>
+
+<div class="form-group">
+  <label for="courseCount">Number of Courses <span class="hint">(4+ gives 100 OMR off)</span></label>
+  <input type="number" id="courseCount" name="courseCount" value="1" min="1" max="8">
+</div>
+
+<div class="form-group">
+<label>Study Mode</label>
+<div class="radio-group">
+  <label class="radio-label" for="fullTime">
+    <input type="radio" id="fullTime" name="studyMode" value="Full-Time" checked>
+    <span>Full-Time</span>
+  </label>
+  <label class="radio-label" for="partTime">
+    <input type="radio" id="partTime" name="studyMode" value="Part-Time">
+    <span>Part-Time</span>
+  </label>
+</div>
+</div>
+</div>
+
+<div class="form-group checkbox-group">
+<label class="checkbox-label" for="scholarshipInfo">
+  <input type="checkbox" id="scholarshipInfo" name="scholarshipInfo">
+  <span>Include scholarship eligibility notes</span>
+</label>
+</div>
+
+<div class="form-group">
+<label for="notes">Questions / Major of Interest</label>
+<textarea id="notes" name="notes" rows="3" placeholder="Write your major or questions..."></textarea>
+</div>
+
+<div class="btn-group">
+<button type="button" id="calcFeeBtn" class="btn btn-primary">Calculate Total Fee</button>
+<button type="reset" id="resetFormBtn" class="btn btn-secondary">Clear Form</button>
+</div>
+</fieldset>
+</form>
+
+    <div id="feeResult" class="result-box"></div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Oman Education Portal | CSDW1103 Web Development Project</p>
+</footer>
+</div>
+
+  <!-- Separate JavaScript file -->
+  <script src="main...js"></script>
+</body>
+</html>
